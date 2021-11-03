@@ -7,7 +7,11 @@ An interactive interface for web3 investors that allows them to build and track 
 In future we plan to build capability to actually execute those buy/sell instructions by adding wallet and an app.   
 
 ### The assets or business models we can target in initial phase - 
-Investments in tokens of L1/L2 blockchains
-Staking, lending 
-Investments in NFTs
-Investments in 
+* Investments in tokens of L1/L2 blockchains
+* Staking, lending  
+* Investments in NFTs
+* Investments in DAOs
+
+![](https://drive.google.com/file/d/1yTdIo7aEPUER3bbApjH0Zbf4FcMd2riH/view?usp=sharing)
+
+
