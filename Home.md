@@ -12,6 +12,6 @@ In future we plan to build capability to actually execute those buy/sell instruc
 * Investments in NFTs
 * Investments in DAOs
 
-![Solution Diagram](https://drive.google.com/file/d/1yTdIo7aEPUER3bbApjH0Zbf4FcMd2riH/view?usp=sharing)
+[Solution overview](https://drive.google.com/file/d/1yTdIo7aEPUER3bbApjH0Zbf4FcMd2riH/view?usp=sharing)
 
 
