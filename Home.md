@@ -18,10 +18,8 @@ The idea is to leverage Chainlink's feeds to get prices for various assets. The 
 
 ## Technology Stack
 
-Front End - React JS for web and React Native for Mobile App
+Front End - React JS for web, Unity based gaming UI for product selection (subject to feasibility) and React Native for Mobile App
 Integration Layer - Chainlink, Node js, Solidity
 Moralis would be used as development framework. More about Moralis from their [documentation](https://docs.moralis.io/introduction/readme)
 
-Think Firebase of crypto. Moralis provides managed backend for blockchain projects. Automatically syncing the balances of your users into the database, allowing you to set up on-chain alerts, watch smart contract events, build indexes, and so much more. All features are accessed through an easy-to-use SDK. All features Moralis provides are cross-chain by default
-
- 
+Think Firebase of crypto. Moralis provides managed backend for blockchain projects. Automatically syncing the balances of your users into the database, allowing you to set up on-chain alerts, watch smart contract events, build indexes, and so much more. All features are accessed through an easy-to-use SDK. All features Moralis provides are cross-chain by default.
